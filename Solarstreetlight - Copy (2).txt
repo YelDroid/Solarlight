@@ -1,0 +1,11 @@
+<html>
+<head>
+    <title>Solar gardenlight</title>
+</head>
+<body bgcolor="lavender" text="black" style="text-align:center;">
+
+    <br><br>
+    <img src="Solarstreetlight.JPG" width="900" height="500" alt="LED Solar Street Light">
+
+</body>
+</html>
